@@ -1,1 +1,1 @@
-Welcome to the MiniDT wiki!
+![Numbering Scheme](https://amapane.web.cern.ch/amapane/miniDT/miniDT-Numbering2.png)
