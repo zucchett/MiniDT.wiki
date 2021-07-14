@@ -4,10 +4,10 @@ Dead channels:
 * L1 W3  - wire removed
 * L1 W13 - wire removed
 * L2 W4  - wire removed
-* L2 W8
+* L2 W8  - FE cable was not properly connected
 * L2 W9  - wire removed
-* L3 W10
-* L3 W14
+* L3 W10 - HV cable disconnected (why?)
+* L3 W14 - HV cable disconnected (why?)
 
 # 2 Curatolo
 
