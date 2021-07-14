@@ -14,12 +14,16 @@ Dead channels:
 # 3 Zanetti
 
 # 4 Gonella
-* L4, W4-5: HV I-beam appears to be dicsonnected; cf. [old wiki](https://github.com/miniDT/miniDT/wiki/Known-issues#disconnetted-i-beam-hvs)
+* L4, W4-5: HV I-beam appears to be disconnected; cf. [old wiki](https://github.com/miniDT/miniDT/wiki/Known-issues#disconnetted-i-beam-hvs)
+* L1, W15: appears to be dead
 
 # 5 Amapane
 
 # 6 Zucchetta
 
+
 # 7 Guiducci/Redondo
+* L1, W13: very low counts, probably dead
+* L4, W3 and W4: very low counts, dead
 
 # 8 
