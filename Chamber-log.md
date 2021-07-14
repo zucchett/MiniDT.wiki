@@ -1,0 +1,25 @@
+# 1 Pazzini
+
+Dead channels:
+* L1 W3  - wire removed
+* L1 W13 - wire removed
+* L2 W4  - wire removed
+* L2 W8
+* L2 W9  - wire removed
+* L3 W10
+* L3 W14
+
+# 2 Curatolo
+
+# 3 Zanetti
+* L4, W4-5: HV I-beam appears to be dicsonnected; cf. [old wiki](https://github.com/miniDT/miniDT/wiki/Known-issues#disconnetted-i-beam-hvs)
+
+# 4 Gonella
+
+# 5 Amapane
+
+# 6 Zucchetta
+
+# 7 Guiducci/Redondo
+
+# 8 
