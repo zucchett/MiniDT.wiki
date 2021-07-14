@@ -12,9 +12,9 @@ Dead channels:
 # 2 Curatolo
 
 # 3 Zanetti
-* L4, W4-5: HV I-beam appears to be dicsonnected; cf. [old wiki](https://github.com/miniDT/miniDT/wiki/Known-issues#disconnetted-i-beam-hvs)
 
 # 4 Gonella
+* L4, W4-5: HV I-beam appears to be dicsonnected; cf. [old wiki](https://github.com/miniDT/miniDT/wiki/Known-issues#disconnetted-i-beam-hvs)
 
 # 5 Amapane
 
