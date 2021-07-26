@@ -10,6 +10,7 @@ Dead channels:
 * L3 W14 - HV cable disconnected (why?)
 
 # 2 Curatolo
+* L3W1 has been problematic in some initial runs, but was OK in others. To be rechecked.
 
 # 3 Zanetti
 * L4, W3 (CH72): low counts, approximately half the rate
